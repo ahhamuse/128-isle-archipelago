@@ -1,0 +1,29 @@
+/* 128-Isle Archipelago: full-viewport stage, canvas letterboxed, parchment UI drawn in-canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0b2233 radial-gradient(1200px 700px at 50% 38%, #17445e 0%, #0b2233 62%, #061521 100%);
+  overflow: hidden;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+#game {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  background: #79b7c9;
+  cursor: crosshair;
+}
+#fallback {
+  color: #f3e5c3;
+  text-align: center;
+  max-width: 34rem;
+  padding: 2rem;
+}
